@@ -1,0 +1,10 @@
+# Packages needed to run on Axelera Europa devices
+#
+# runtime and firmware MUST be the same version: the .so and the device firmware are a
+# matched pair
+#
+# 1.10 or newer: earlier runtimes reject the model.json 6.0 that current builds use
+# ("Unsupported model version: 6.0") and lack the public ModelInstance.run_graph.
+--extra-index-url https://software.axelera.ai/artifactory/api/pypi/axelera-pypi/simple
+axelera-runtime==1.10.0
+axelera-firmware==1.10.0

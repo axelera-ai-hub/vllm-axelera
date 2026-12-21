@@ -1,0 +1,22 @@
+# Personal: points pyright at this dev's vllm venv/checkout (see pyproject.toml).
+pyrightconfig.json
+
+# Compiled device artifacts the tests load
+artifacts/
+
+.venv/
+.venv-chroot/
+
+__pycache__/
+*.egg-info/
+
+# benchmarks/: detached worktrees bench.py checks commits out into, and .cache/ (venvs, bundles,
+# and runs/: the run files, whose index is benchmarks/store/, see benchmarks/store.py)
+.bench-worktrees/
+benchmarks/.cache/
+# soak.py's --results-dir in its usage example: hours of phase results, samples and a server log
+benchmarks/soak/
+
+*.DS_Store
+
+CLAUDE.md

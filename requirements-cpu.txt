@@ -1,0 +1,9 @@
+# Install with uv so torch resolves to its CPU build too:
+#   uv pip install --torch-backend cpu -r requirements-cpu.txt
+#
+# We need the CPU build of vllm and not the GPU one. This is only published as
+# a GitHub release artifact
+vllm @ https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl
+
+pytest
+transformers
